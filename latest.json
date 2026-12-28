@@ -1,17 +1,17 @@
 {
   "format": "voiceover-update-manifest-v1",
-  "version": "1.0.7",
+  "version": "1.0.7.1",
   "min_version": "1.0.1",
-  "notes": "在线更新更稳：检查更新会同时查询 raw、GitHub Releases 和 jsDelivr 等多个地址，采用版本最高的有效清单，不再被旧镜像误判为最新；更新包支持多个下载地址，下载失败会自动换源重试。建议 v1.0.5 及以上版本都升级到本版本。",
-  "package_url": "voiceover-update-v1.0.7.zip",
+  "notes": "在线更新测试版（1.0.7-test）：用于验证检查更新、下载、SHA-256 校验、旧版备份和自动重启；不包含新的功能改动。测试版使用数字版本号 1.0.7.1，便于旧版本正确比较版本。",
+  "package_url": "voiceover-update-v1.0.7.1.zip",
   "package_urls": [
-    "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.zip",
-    "https://raw.githubusercontent.com/Carolyn2099/Voiceover-updates/main/voiceover-update-v1.0.7.zip",
-    "https://fastly.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.zip",
-    "https://gcore.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.zip",
-    "https://github.com/Carolyn2099/Voiceover-updates/releases/download/v1.0.7/voiceover-update-v1.0.7.zip"
+    "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.1.zip",
+    "https://raw.githubusercontent.com/Carolyn2099/Voiceover-updates/main/voiceover-update-v1.0.7.1.zip",
+    "https://fastly.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.1.zip",
+    "https://gcore.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.1.zip",
+    "https://github.com/Carolyn2099/Voiceover-updates/releases/download/v1.0.7.1/voiceover-update-v1.0.7.1.zip"
   ],
-  "package_name": "voiceover-update-v1.0.7.zip",
-  "package_size": 248728,
-  "package_sha256": "803f3a87cb939aa07a56123411eb00613af4b689bd4979d60c563f7ebc858e1b"
+  "package_name": "voiceover-update-v1.0.7.1.zip",
+  "package_size": 248870,
+  "package_sha256": "d16779519d5d581dcde01161d23adee19081ba0f61cd6045c89b70b59b7434bf"
 }
