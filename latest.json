@@ -1,10 +1,10 @@
 {
   "format": "voiceover-update-manifest-v1",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "min_version": "1.0.1",
-  "notes": "正式启用在线更新：在设置与关于→软件更新中点击检查更新，发现新版本后点击立即更新，软件会自动下载、校验、备份旧版、升级并重启。模型、运行环境、音色与项目数据保持不变；离线更新包方式继续保留作为备用。",
-  "package_url": "https://raw.githubusercontent.com/Carolyn2099/Voiceover-updates/main/voiceover-update-v1.0.3.zip",
-  "package_name": "voiceover-update-v1.0.3.zip",
-  "package_size": 152751,
-  "package_sha256": "56b76e606579488736f6c5d357b1cce9bbbdd339dfe561147dac0796b056aa7b"
+  "notes": "新增“版本更新”页面，展示每个版本的新增功能和重要变化。数据和音色库改存到安装目录下的 data 文件夹，默认导出文件夹改为安装目录下的 exports；首次启动会自动迁移旧版本数据，保留音色、文案、项目和设置。",
+  "package_url": "https://raw.githubusercontent.com/Carolyn2099/Voiceover-updates/main/voiceover-update-v1.0.4.zip",
+  "package_name": "voiceover-update-v1.0.4.zip",
+  "package_size": 161065,
+  "package_sha256": "8757ec8f43254051acaef0e1a8f9eeda0e07a83e9b0fc0f1f07580c538d2fc6a"
 }
