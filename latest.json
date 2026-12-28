@@ -3,8 +3,8 @@
   "version": "1.0.5",
   "min_version": "1.0.1",
   "notes": "启动速度优化：语音识别、语音合成和音频处理等组件改为真正开始时才加载，显卡检测结果缓存。安装版改用“声刻配音台.exe”启动器，任务管理器和快捷方式都显示“声刻配音台”，不再显示 Python。",
-  "package_url": "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.5.zip",
-  "package_name": "voiceover-update-v1.0.5.zip",
-  "package_size": 246848,
-  "package_sha256": "6181995214a8cfc4ecc33e854d12b69fbcf23f2c2398249906ee39ddec9054c5"
+  "package_url": "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.5-r2.zip",
+  "package_name": "voiceover-update-v1.0.5-r2.zip",
+  "package_size": 246925,
+  "package_sha256": "5c28c11f8530338c562376764fa8dc869c1481f2cfc27948a8338ff908ebfe5f"
 }
