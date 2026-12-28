@@ -1,10 +1,17 @@
 {
   "format": "voiceover-update-manifest-v1",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "min_version": "1.0.1",
-  "notes": "默认音色现在可以删除：在音色库选中“我的默认音色”点删除即可，删除后重新启动不会自动加回。需要时可点新增的“恢复默认”按钮重新加入内置默认音色。音色库为空时，批量生成页会提示先添加或恢复音色。",
-  "package_url": "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.6.zip",
-  "package_name": "voiceover-update-v1.0.6.zip",
-  "package_size": 247733,
-  "package_sha256": "4c665928681de243b6513ab07b9b99b5b424f405f5fd111259c0e84e0796eb47"
+  "notes": "在线更新更稳：检查更新会同时查询 raw、GitHub Releases 和 jsDelivr 等多个地址，采用版本最高的有效清单，不再被旧镜像误判为最新；更新包支持多个下载地址，下载失败会自动换源重试。建议 v1.0.5 及以上版本都升级到本版本。",
+  "package_url": "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.zip",
+  "package_urls": [
+    "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.zip",
+    "https://raw.githubusercontent.com/Carolyn2099/Voiceover-updates/main/voiceover-update-v1.0.7.zip",
+    "https://fastly.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.zip",
+    "https://gcore.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.zip",
+    "https://github.com/Carolyn2099/Voiceover-updates/releases/download/v1.0.7/voiceover-update-v1.0.7.zip"
+  ],
+  "package_name": "voiceover-update-v1.0.7.zip",
+  "package_size": 248728,
+  "package_sha256": "803f3a87cb939aa07a56123411eb00613af4b689bd4979d60c563f7ebc858e1b"
 }
