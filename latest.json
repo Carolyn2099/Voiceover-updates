@@ -3,7 +3,7 @@
   "version": "1.0.7",
   "min_version": "1.0.1",
   "notes": "在线更新更稳：检查更新会同时查询 raw、GitHub Releases 和 jsDelivr 等多个地址，采用版本最高的有效清单，不再被旧镜像误判为最新；更新包支持多个下载地址，下载失败会自动换源重试。建议 v1.0.5 及以上版本都升级到本版本。",
-  "package_url": "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.zip",
+  "package_url": "voiceover-update-v1.0.7.zip",
   "package_urls": [
     "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.7.zip",
     "https://raw.githubusercontent.com/Carolyn2099/Voiceover-updates/main/voiceover-update-v1.0.7.zip",
