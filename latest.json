@@ -1,10 +1,10 @@
 {
   "format": "voiceover-update-manifest-v1",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "min_version": "1.0.1",
-  "notes": "启动速度优化：语音识别、语音合成和音频处理等组件改为真正开始时才加载，显卡检测结果缓存。安装版改用“声刻配音台.exe”启动器，任务管理器和快捷方式都显示“声刻配音台”，不再显示 Python。",
-  "package_url": "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.5-r2.zip",
-  "package_name": "voiceover-update-v1.0.5-r2.zip",
-  "package_size": 246925,
-  "package_sha256": "5c28c11f8530338c562376764fa8dc869c1481f2cfc27948a8338ff908ebfe5f"
+  "notes": "默认音色现在可以删除：在音色库选中“我的默认音色”点删除即可，删除后重新启动不会自动加回。需要时可点新增的“恢复默认”按钮重新加入内置默认音色。音色库为空时，批量生成页会提示先添加或恢复音色。",
+  "package_url": "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.6.zip",
+  "package_name": "voiceover-update-v1.0.6.zip",
+  "package_size": 247733,
+  "package_sha256": "4c665928681de243b6513ab07b9b99b5b424f405f5fd111259c0e84e0796eb47"
 }
