@@ -3,7 +3,7 @@
   "version": "1.0.4",
   "min_version": "1.0.1",
   "notes": "新增“版本更新”页面，展示每个版本的新增功能和重要变化。数据和音色库改存到安装目录下的 data 文件夹，默认导出文件夹改为安装目录下的 exports；首次启动会自动迁移旧版本数据，保留音色、文案、项目和设置。",
-  "package_url": "https://cdn.jsdelivr.net/gh/Carolyn2099/Voiceover-updates@main/voiceover-update-v1.0.4.zip",
+  "package_url": "voiceover-update-v1.0.4.zip",
   "package_name": "voiceover-update-v1.0.4.zip",
   "package_size": 161065,
   "package_sha256": "8757ec8f43254051acaef0e1a8f9eeda0e07a83e9b0fc0f1f07580c538d2fc6a"
